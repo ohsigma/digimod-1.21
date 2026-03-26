@@ -1,5 +1,7 @@
 {
   "item.digimod.diginite_ingot": "Diginite Ingot",
   "item.digimod.raw_diginite": "Raw Diginite",
-  "item.digimod.diginite_nugget": "Diginite Nugget"
+  "item.digimod.diginite_nugget": "Diginite Nugget",
+
+  "itemgroup.digimod.digi_mod": "Digi Mod"
 }
