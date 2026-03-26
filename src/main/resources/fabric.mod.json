@@ -5,11 +5,12 @@
 	"name": "DigiMod",
 	"description": "If you see this the mod isn't done.",
 	"authors": [
-		"Sigma"
+		"Sigma - Code",
+		"Fugu - Textures"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/digimod/icon.png",
