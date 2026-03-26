@@ -11,6 +11,7 @@ import net.minecraft.util.Identifier;
 public class ModItems {
     public static final Item DIGINITE_INGOT = registerItem("diginite_ingot", new Item(new Item.Settings()));
     public static final Item RAW_DIGINITE = registerItem("raw_diginite", new Item(new Item.Settings()));
+    public static final Item DIGINITE_NUGGET = registerItem("diginite_nugget",new Item(new Item.Settings()));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(DigiMod.MOD_ID, name), item);
@@ -22,6 +23,7 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(fabricItemGroupEntries -> {
             fabricItemGroupEntries.add(DIGINITE_INGOT);
             fabricItemGroupEntries.add(RAW_DIGINITE);
+            fabricItemGroupEntries.add(DIGINITE_NUGGET);
         });
     }
 }
