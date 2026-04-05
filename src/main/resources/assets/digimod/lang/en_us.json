@@ -3,5 +3,10 @@
   "item.digimod.raw_diginite": "Raw Diginite",
   "item.digimod.diginite_nugget": "Diginite Nugget",
 
+
+
+  "block.digimod.block_of_diginite": "Block of Diginite",
+  "block.digimod.raw_diginite_block": "Raw Diginite Block",
+
   "itemgroup.digimod.digi_mod": "Digi Mod"
 }
