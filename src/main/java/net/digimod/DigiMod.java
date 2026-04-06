@@ -1,5 +1,6 @@
 package net.digimod;
 
+import net.digimod.block.ModBlocks;
 import net.digimod.item.ModItemGroups;
 import net.digimod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -16,5 +17,6 @@ public class DigiMod implements ModInitializer {
 		ModItemGroups.registerItemGroups();
 
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 }
