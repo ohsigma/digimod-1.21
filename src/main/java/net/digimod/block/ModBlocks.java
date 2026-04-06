@@ -35,9 +35,9 @@ public class ModBlocks {
     public static void registerModBlocks(){
         DigiMod.LOGGER.info("Registering Mod Blocks for " + DigiMod.MOD_ID);
 
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(fabricItemGroupEntries -> {
-                fabricItemGroupEntries.add(ModBlocks.BLOCK_OF_DIGINITE);
-                fabricItemGroupEntries.add(ModBlocks.RAW_DIGINITE_BLOCK);
-        });
+        //  ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(fabricItemGroupEntries -> {
+        //        fabricItemGroupEntries.add(ModBlocks.BLOCK_OF_DIGINITE);
+          //      fabricItemGroupEntries.add(ModBlocks.RAW_DIGINITE_BLOCK);
+        //});
     }
 }

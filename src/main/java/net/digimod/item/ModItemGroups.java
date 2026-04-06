@@ -1,6 +1,7 @@
 package net.digimod.item;
 
 import net.digimod.DigiMod;
+import net.digimod.block.ModBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -18,6 +19,8 @@ public class ModItemGroups {
                         entries.add(ModItems.DIGINITE_NUGGET);
                         entries.add(ModItems.DIGINITE_INGOT);
                         entries.add(ModItems.RAW_DIGINITE);
+                        entries.add(ModBlocks.RAW_DIGINITE_BLOCK);
+                        entries.add(ModBlocks.BLOCK_OF_DIGINITE);
 
 
 
