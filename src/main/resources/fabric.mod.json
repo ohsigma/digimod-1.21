@@ -8,10 +8,7 @@
 		"Sigma - Code",
 		"Fugu - Textures"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/"
-	},
+
 	"license": "CC0-1.0",
 	"icon": "assets/digimod/icon.png",
 	"environment": "*",

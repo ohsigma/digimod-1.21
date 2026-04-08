@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "digimod:diginite_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "digimod:diginite_nugget"
+  }
+}
