@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "group": "diginite_nugget",
+  "ingredient": {
+    "item": "digimod:raw_diginite"
+  },
+  "result": {
+    "id": "digimod:diginite_nugget"
+  }
+}

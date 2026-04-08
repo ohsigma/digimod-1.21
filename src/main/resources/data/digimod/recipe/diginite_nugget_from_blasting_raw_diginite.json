@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "group": "diginite_nugget",
+  "ingredient": {
+    "item": "digimod:raw_diginite"
+  },
+  "result": {
+    "id": "digimod:diginite_nugget"
+  }
+}
