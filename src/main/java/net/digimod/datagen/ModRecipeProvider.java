@@ -29,8 +29,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     offerSmelting(recipeExporter, DIGINITE_SMELTABLES, RecipeCategory.MISC, ModItems.DIGINITE_NUGGET, 1f, 200, "diginite");
     offerBlasting(recipeExporter, DIGINITE_SMELTABLES, RecipeCategory.MISC, ModItems.DIGINITE_NUGGET, 0.5f, 100, "diginite");
 
-   // offerReversibleCompactingRecipes(recipeExporter, RecipeCategory.BUILDING_BLOCKS, ModItems.DIGINITE_INGOT,
-     //       RecipeCategory.DECORATIONS, ModBlocks.BLOCK_OF_DIGINITE);
+    offerReversibleCompactingRecipes(recipeExporter, RecipeCategory.MISC, ModItems.DIGINITE_NUGGET,
+           RecipeCategory.MISC, ModItems.DIGINITE_INGOT);
+
+
 
     ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.BLOCK_OF_DIGINITE)
             .pattern("DDD")
@@ -76,16 +78,23 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(ModItems.DIGINITE_INGOT), conditionsFromItem(ModItems.DIGINITE_INGOT))
                 .offerTo(recipeExporter);
 
-    ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DIGINITE_NUGGET, 9)
-            .input(ModItems.DIGINITE_INGOT)
-            .criterion(hasItem(ModItems.DIGINITE_INGOT), conditionsFromItem(ModItems.DIGINITE_INGOT))
-            .offerTo(recipeExporter);
+    //    ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DIGINITE_INGOT)
+    //           .pattern("NNN")
+    //           .pattern("NNN")
+    //            .pattern("NNN")
+    //           .input('N', ModItems.DIGINITE_NUGGET)
+    //           .criterion(hasItem(ModItems.DIGINITE_NUGGET), conditionsFromItem(ModItems.DIGINITE_NUGGET))
+    //            .offerTo(recipeExporter);
 
-    ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DIGINITE_INGOT, 9)
-            .input(ModBlocks.BLOCK_OF_DIGINITE)
-            .criterion(hasItem(ModBlocks.BLOCK_OF_DIGINITE), conditionsFromItem(ModBlocks.BLOCK_OF_DIGINITE))
-            .offerTo(recipeExporter);
+  //  ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DIGINITE_NUGGET, 9)
+  //          .input(ModItems.DIGINITE_INGOT)
+  //          .criterion(hasItem(ModItems.DIGINITE_INGOT), conditionsFromItem(ModItems.DIGINITE_INGOT))
+  //          .offerTo(recipeExporter);
 
+  // ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DIGINITE_INGOT, 9)
+  //          .input(ModBlocks.BLOCK_OF_DIGINITE)
+  //          .criterion(hasItem(ModBlocks.BLOCK_OF_DIGINITE), conditionsFromItem(ModBlocks.BLOCK_OF_DIGINITE))
+  //          .offerTo(recipeExporter);
 
 
     }

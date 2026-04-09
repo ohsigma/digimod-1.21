@@ -15,7 +15,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
-        addDrop(ModBlocks.BLOCK_OF_DIGINITE);
+     //   addDrop(ModBlocks.BLOCK_OF_DIGINITE);
         addDrop(ModBlocks.RAW_DIGINITE_BLOCK, oreDrops(ModBlocks.RAW_DIGINITE_BLOCK, ModItems.RAW_DIGINITE));
 
     }
