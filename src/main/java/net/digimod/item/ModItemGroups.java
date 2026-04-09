@@ -22,6 +22,12 @@ public class ModItemGroups {
                         entries.add(ModBlocks.RAW_DIGINITE_BLOCK);
                         entries.add(ModBlocks.BLOCK_OF_DIGINITE);
 
+                        //tools
+                        entries.add(ModItems.DIGINITE_AXE);
+                        entries.add(ModItems.DIGINITE_PICKAXE);
+                        entries.add(ModItems.DIGINITE_SHOVEL);
+                        entries.add(ModItems.DIGINITE_SWORD);
+
 
 
                     }).build());
