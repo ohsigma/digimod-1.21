@@ -17,7 +17,7 @@ public enum ModToolMaterials implements ToolMaterial {
         DIGINITE(ModTags.Blocks.INCORRECT_FOR_DIGINITE_TOOL,
                 8008,
                 16.0F,
-                6.0F,
+                8.0F,
                 28,
                 () -> Ingredient.ofItems(ModItems.DIGINITE_INGOT));
 

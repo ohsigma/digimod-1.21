@@ -27,7 +27,7 @@ public class ModItems {
     public static final Item DIGINITE_AXE = registerItem("diginite_axe",
             new AxeItem(ModToolMaterials.DIGINITE, new Item.Settings()
                     .attributeModifiers(AxeItem.createAttributeModifiers(ModToolMaterials.DIGINITE,
-                            6, -3.2f))));
+                            6, -3.1f))));
 
 
 
